@@ -229,23 +229,33 @@ Was möchte ich das nächste mal machen? Ich möchte die Kakteen anfangen.
 
 ### Planung 04.12.2026
 
-- [x] The Farmer was replaced: Kakteen Sortierungsalgorithmus
+- [x] C# Quizaufgaben: Preisrechner
 - [x] AP
 - [x] AP
 
 
 #### Tagesreflexion
-<!--
-Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
-und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
-Nicht wiederholen, was die Checkboxen schon aussagen.
-Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
--->
 
+C# Quizaufgabe für heute, Preisrechner. Falls der Preis über 50 CHF ist wird die shipping weggenommen. D.h. free delivery. Es kann aber kein negativen Preis geben, wenn es nichts im Warenkorb gibt und falls es unter 50 CHF ist wird shipping cost hinzugefügt --> also 7.90 dazuaddieren. Das habe ich probiert in Code in C# umzusetzen. Am meisten Probleme hatte ich beim konvertieren von Datentypen, da ConsoleReadline Datentyp String ist, brauche aber double zum rechnen.  
 
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
+
+### Planung 11.12.2026
+
+- [x] C# Quizaufgaben: Listen bereinigung
+- [x] Farmer was replaced: Kakteen vs Kacktussen ;)
+- [x] AP
+
+
+#### Tagesreflexion
+
+-
+<!--
+Fügen Sie hier die weiteren Tage der Lernperiode ein.
+-->
+
 
 
 
