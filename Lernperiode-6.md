@@ -238,6 +238,38 @@ Was möchte ich das nächste mal machen? Ich möchte die Kakteen anfangen.
 
 C# Quizaufgabe für heute, Preisrechner. Falls der Preis über 50 CHF ist wird die shipping weggenommen. D.h. free delivery. Es kann aber kein negativen Preis geben, wenn es nichts im Warenkorb gibt und falls es unter 50 CHF ist wird shipping cost hinzugefügt --> also 7.90 dazuaddieren. Das habe ich probiert in Code in C# umzusetzen. Am meisten Probleme hatte ich beim konvertieren von Datentypen, da ConsoleReadline Datentyp String ist, brauche aber double zum rechnen.  
 
+Unfertiger Code:
+
+'C#'
+```
+using System;
+using System.Runtime.ConstrainedExecution;
+
+double order_price = 0;
+double shipping_cost = 7.9;
+double final_price = 0;
+
+while (true)
+{
+    Console.WriteLine("Preis eingeben");
+    order_price = Convert.ToDouble(Console.ReadLine());
+    if (order_price >= 50)
+    {
+        System.Console.WriteLine("Price Total: " + Convert.ToString(order_price) + "CHF");
+    }
+    else if (order_price <= 50)
+    {
+        final_price = Convert.ToDouble(order_price) + shipping_cost;
+        System.Console.WriteLine("Price Total: " + Convert.ToString(final_price) + "CHF");
+    }
+    else
+    {
+        System.Console.WriteLine("Price Total: 0CHF");
+    }
+}
+```
+
+
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
