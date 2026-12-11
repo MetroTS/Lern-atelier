@@ -302,6 +302,16 @@ while (true)
 Der Code wurde nochmal mit Eric ausgearbeitet und jetzt funktioniert alles wunderbar. Ich habe die Magicnumber 50 richtig definiert und habe die nested if statements entfernt. Ich habe auch bei einem Edge-Case eine ErrorException hinzugefügt, sodass kein komischer Output rauskommt. Ich brauche jetzt noch ein paar mehr wörter also evoila.
 
 -
+### Planung 18.12.2026
+
+- [ ] AP
+- [ ] AP
+- [ ] C# weiterarbeiten
+
+#### Tagesreflexion
+
+...Ihr Text...
+
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
