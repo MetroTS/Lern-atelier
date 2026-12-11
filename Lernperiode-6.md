@@ -276,12 +276,38 @@ Fügen Sie hier die weiteren Tage der Lernperiode ein.
 
 ### Planung 11.12.2026
 
-- [x] C# Quizaufgaben: Listen bereinigung
-- [x] Farmer was replaced: Kakteen vs Kacktussen ;)
+- [x] C# Quizaufgaben: Preisrechner fertig
+- [x] AP
 - [x] AP
 
 
 #### Tagesreflexion
+
+'C#'
+```
+while (true)
+{
+    Console.WriteLine("Preis eingeben");                                                        // Enter your desired Price
+    order_price = Convert.ToDouble(Console.ReadLine());    
+    if (order_price < 0)
+    {
+        throw new ArgumentException("fuck u, no negative numbers (error 124431892485)");
+    }                                   // Reading Input commmand
+    else if (order_price >= min_amnt_free_shipping)                                                                      // if the Order is >= 50 then leave Shipping Costs out
+    {
+        System.Console.WriteLine("Price Total: " + Convert.ToString(order_price) + "CHF");
+    }
+    else if (order_price != 0)                                                                       // if the Order is <= 50 then put Shipping Costs in
+    {
+        final_price = Convert.ToDouble(order_price) + shipping_cost;
+        System.Console.WriteLine("Price Total: " + Convert.ToString(final_price) + "CHF");
+    }
+    else{
+        System.Console.WriteLine("Price Total: 0CHF");                                      // to avoid -1 Price, add an EdgeCase
+    } 
+}
+```
+Der Code wurde nochmal mit Eric ausgearbeitet und jetzt funktioniert alles wunderbar. Ich habe die Magicnumber 50 richtig definiert und habe die nested if statements entfernt. Ich habe auch bei einem Edge-Case eine ErrorException hinzugefügt, sodass kein komischer Output rauskommt.
 
 -
 <!--
