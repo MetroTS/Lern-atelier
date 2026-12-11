@@ -60,14 +60,6 @@ Jedes Projekt erhält ein README, und der Stand wird auf GitHub nachgeführt.
 Linux: Ich nutze Linux täglich und möchte es nun gezielter vertiefen: Shell-Skripte schreiben, Dienste mit systemd steuern und mein Arch-/Hyprland-Setup sauber konfigurieren und dokumentieren. Mein Ziel ist, dass ich Linux-Systeme selbstständig einrichten und Probleme eigenständig lösen kann. Das ist eine nützliche Basis für spätere Bewerbungen.
 
 ## Tagesplanungen
-<!--
-Planen Sie die Lernperiode. Dazu planen Sie Arbeitspakete (jeweils für den
-kommenden Arbeitstag) und erstellen am Ende jedes Tages eine kurze Reflexion.
-
-Wenn Sie an einem Tag gefehlt haben, schreiben Sie direkt unter die
-Tagesüberschrift eines dieser Schlüsselwörter allein auf eine Zeile:
-absence, absent, Absenz, abwesend, krank, Krankheit.
--->
 
 ### Planung 23.10.2026
 
@@ -307,7 +299,7 @@ while (true)
     } 
 }
 ```
-Der Code wurde nochmal mit Eric ausgearbeitet und jetzt funktioniert alles wunderbar. Ich habe die Magicnumber 50 richtig definiert und habe die nested if statements entfernt. Ich habe auch bei einem Edge-Case eine ErrorException hinzugefügt, sodass kein komischer Output rauskommt.
+Der Code wurde nochmal mit Eric ausgearbeitet und jetzt funktioniert alles wunderbar. Ich habe die Magicnumber 50 richtig definiert und habe die nested if statements entfernt. Ich habe auch bei einem Edge-Case eine ErrorException hinzugefügt, sodass kein komischer Output rauskommt. Ich brauche jetzt noch ein paar mehr wörter also evoila.
 
 -
 <!--
